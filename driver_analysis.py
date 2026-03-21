@@ -34,7 +34,7 @@ for region, key in zip(['upstream', 'midstream', 'downstream'], ['up', 'mid', 'd
     X, y = prepare_data(region)
     
     # 训练随机森林
-    rf = RandomForestRegressor(n_estimators=100, random_state=42)
+    rf = RandomForestRegressor(n_estimators=1000, random_state=42)
     rf.fit(X, y)
     
     # 存储特征重要性
